@@ -1,6 +1,6 @@
 Stone and brick mailbox columns are a great way to add elegance to your property. Made from chopped limestone, they offer durability, customization options, and a modern aesthetic. TGM provides professional installation services for stone mailboxes in Greater Houston.
 
-Stone and brick mailbox (https://texasgardenmaterials.com/product/brick-mailbox-2-x-5/) are an excellent choice to enhance the aesthetic appeal of your home or business. Using naturally chopped stone limestone can offer a timeless and elegant look. They offer durability, customization options, and a modern aesthetic complementing various architectural styles.
+Stone and [brick mailbox](https://texasgardenmaterials.com/product/brick-mailbox-2-x-5/) columns are an excellent choice to enhance the aesthetic appeal of your home or business. Using naturally chopped stone limestone can offer a timeless and elegant look. They offer durability, customization options, and a modern aesthetic complementing various architectural styles.
 
 Stone and brick are ideal for mailbox columns due to their resistance to weather, impact, pests, and fading. They are heavy, stable, and low-maintenance, with a timeless appearance that never goes out of style. Stone is ideal for mailbox columns due to their resistance to weather, impact, pests, and fading. They are heavy, stable, and low-maintenance, with a timeless appearance that never goes out of style. Stone mailbox columns provide both an attractive appearance and long-lasting durability.
 
